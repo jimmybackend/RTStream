@@ -1,0 +1,7 @@
+{
+  "client_name": "rtstream-python-demo",
+  "supported_versions": [
+    1
+  ],
+  "carrier": "tcp-demo"
+}

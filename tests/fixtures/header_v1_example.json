@@ -1,0 +1,16 @@
+{
+  "magic": "RTS1",
+  "version": 1,
+  "flags": 3,
+  "packet_type": 5,
+  "header_len": 40,
+  "session_id": 100,
+  "channel_id": 1,
+  "stream_id": 7,
+  "sequence": 42,
+  "ack": 41,
+  "frag_index": 0,
+  "frag_count": 1,
+  "timestamp_us": 123456789,
+  "payload_len": 1024
+}

@@ -1,0 +1,7 @@
+{
+  "kind": "data-ack",
+  "ack_sequence": 2,
+  "received_bytes": 4096,
+  "channel_id": 1,
+  "stream_id": 1
+}

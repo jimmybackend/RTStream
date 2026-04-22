@@ -1,0 +1,12 @@
+{
+  "session_id": 1001,
+  "version": 1,
+  "carrier": "tcp-demo",
+  "features": [
+    "session",
+    "channel",
+    "stream",
+    "fragmentation",
+    "ack"
+  ]
+}

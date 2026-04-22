@@ -1,0 +1,5 @@
+{
+  "code": "unsupported_packet_type",
+  "message": "packet_type no soportado",
+  "detail": "OPEN_CHANNEL no implementado en este perfil"
+}

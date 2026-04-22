@@ -1,0 +1,10 @@
+[package]
+name = "rtstream-core"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Core types and binary header logic for RTStream"
+
+[lib]
+name = "rtstream_core"
+path = "src/lib.rs"
